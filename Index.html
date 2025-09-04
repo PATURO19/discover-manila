@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Manila</title>
+
+  <style>
+    /* General body and background */
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background: url('manilacover.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+      position: relative;
+      z-index: 0;
+    }
+
+    /* Overlay effect for faded/darker background */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6); /* darker fade */
+      z-index: -1;
+    }
+
+    header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6); /* semi-transparent */
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px); /* adds modern blur effect */
+}
+
+
+    header h1 {
+      margin: 0;
+      font-family: 'Times New Roman', serif;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+      font-family: 'Times New Roman', serif;
+    }
+
+    nav a:hover {
+      color: orange;
+    }
+
+    .hero {
+      height: 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 2em;
+      text-align: center;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+      font-family: 'Times New Roman', serif;
+      font-weight: normal;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      color: #ffcc66;
+      font-family: 'Merriweather', serif;
+    }
+
+    /* Top Attractions */
+    .attractions {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    .attraction-card {
+      position: relative;
+      width: 100%;
+      height: 250px;
+      overflow: hidden;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.4s;
+    }
+
+    .attraction-card:hover {
+      transform: scale(1.05);
+    }
+
+    .attraction-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s;
+    }
+
+    .attraction-text {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.3);
+      color: white;
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+
+    .attraction-card:hover .attraction-text {
+      opacity: 1;
+    }
+
+    .attraction-text h3 {
+      margin: 0;
+      font-family: 'Merriweather', serif;
+      font-weight: 700;
+      font-size: 2em;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    .attraction-text p {
+      margin-top: 10px;
+      font-family: 'Roboto', sans-serif;
+      font-size: 1em;
+      text-shadow: 1px 1px 3px black;
+    }
+
+    /* Contact section center alignment */
+    #contact {
+      text-align: center;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Discover Manila</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#about">About</a>
+      <a href="#attractions">Attractions</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>Welcome to Manila, the Heart of the Philippines!</h2>
+  </div>
+
+  <section id="about">
+    <h2>About Manila</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      Manila, the capital of the Philippines, is a vibrant city that blends history, culture, and modern life. Known for its bustling streets, diverse communities, and iconic landmarks, Manila offers visitors a unique experience of Filipino life. From the historic walls of Intramuros to the lively shores of Manila Bay, the city is a fascinating mix of the past and the present, inviting travelers to explore its timeless charm.
+    </p>
+  </section>
+
+  <section id="attractions">
+    <h2>Top Attractions</h2>
+    <div class="attractions">
+      <a href="intramuros.html" class="attraction-card">
+        <img src="intramuroscover.jpg" alt="Intramuros">
+        <div class="attraction-text">
+          <h3>Intramuros</h3>
+          <p>The historic walled city built during the Spanish colonial period.</p>
+        </div>
+      </a>
+
+      <a href="rizalpark.html" class="attraction-card">
+        <img src="rizalparkcover.jpg" alt="Rizal Park">
+        <div class="attraction-text">
+          <h3>Rizal Park</h3>
+          <p>A national historical park dedicated to the national hero, Dr. José Rizal.</p>
+        </div>
+      </a>
+
+      <a href="manilacathedral.html" class="attraction-card">
+        <img src="manilacathedralcover.jpg" alt="Manila Cathedral">
+        <div class="attraction-text">
+          <h3>Manila Cathedral</h3>
+          <p>The premier church of the Philippines, located within Intramuros.</p>
+        </div>
+      </a>
+
+      <a href="museum.html" class="attraction-card">
+        <img src="museumcover.jpg" alt="Museum of Fine Arts">
+        <div class="attraction-text">
+          <h3>Museum of Fine Arts</h3>
+          <p>Home to Juan Luna’s Spoliarium and other Filipino masterpieces.</p>
+        </div>
+      </a>
+
+      <a href="manilabay.html" class="attraction-card">
+        <img src="manilabaycover.jpg" alt="Manila Bay">
+        <div class="attraction-text">
+          <h3>Manila Bay</h3>
+          <p>Famous for its stunning sunset and lively seaside atmosphere.</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: Kaine0919@gmail.com</p>
+    <p>Phone: +63 981 472 0410</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Discover Manila | ICT Project</p>
+  </footer>
+
+</body>
+</html>
